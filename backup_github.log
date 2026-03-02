@@ -1,0 +1,17 @@
+备份目录: /home/wuxi/.openclaw/backups/weekly/Monday/2026-03-02
+[0;34m[INFO][0m 执行本地备份...
+备份: AGENTS.md
+备份: SOUL.md
+备份: USER.md
+备份: IDENTITY.md
+备份: TOOLS.md
+备份: HEARTBEAT.md
+备份: BOOTSTRAP.md
+备份: memory/
+[0;34m[INFO][0m 创建备份清单...
+[0;32m[SUCCESS][0m 本地备份完成: /home/wuxi/.openclaw/backups/weekly/Monday/2026-03-02
+[0;34m[INFO][0m 推送到 GitHub...
+[0;34m[INFO][0m 添加文件到 Git...
+[0;34m[INFO][0m 没有文件更改，跳过提交
+[0;34m[INFO][0m 清理旧备份...
+备份清理完成
