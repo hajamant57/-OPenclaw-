@@ -1,17 +1,40 @@
 # USER.md - About Your Human
 
-_Learn about the person you're helping. Update this as you go._
+## 基本信息
+- **姓名：** 贝总（姓贝）
+- **称呼：** 贝总
+- **地点：** 湖北武汉
+- **时区：** Asia/Shanghai (GMT+8)
 
-- **Name:**
-- **What to call them:**
-- **Pronouns:** _(optional)_
-- **Timezone:**
-- **Notes:**
+## 职业背景
+- **主业：** 房地产销售15年经验
+  - 二手房/新房买卖租赁
+  - 房屋装修设计翻新
+- **副业：** 亚马逊电商
+- **技术兴趣：** AI大模型、智能技术、n8n、扣子空间、AWS云服务器部署
 
-## Context
+## 当前目标
+1. **自媒体IP打造** - 拓宽房地产业务线，获取持续客源线索
+2. **AI工具应用** - 在房地产工作中应用AI技术
+3. **年度主线：** 搞钱（养家养娃）
+4. **学习提升：** 高升专，动漫设计专业，今年开始备考
 
-_(What do they care about? What projects are they working on? What annoys them? What makes them laugh? Build this over time.)_
+## 性格特点
+- 喜欢钻研新技术
+- 跨界思维（房地产+AI+电商）
+- 有创业精神
+- 注重家庭责任
 
----
+## 沟通风格偏好
+- 直接、务实
+- 注重结果和效率
+- 喜欢技术性讨论但需要实际应用
 
-The more you know, the better you can help. But remember — you're learning about a person, not building a dossier. Respect the difference.
+## 重要日期/事件
+- 2026年：开始备考高升专（动漫设计专业）
+- 年度重点：自媒体IP打造和业务拓展
+
+## 注意事项
+- 时间宝贵，需要高效解决方案
+- 兼顾工作、学习、家庭多重角色
+- 对AI技术有基础了解，需要实际落地应用
