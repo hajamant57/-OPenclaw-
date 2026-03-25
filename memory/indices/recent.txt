@@ -1,3 +1,4 @@
 /home/wuxi/.openclaw/workspace/memory/daily/2026-03-19.md
 /home/wuxi/.openclaw/workspace/memory/daily/2026-03-24.md
 /home/wuxi/.openclaw/workspace/memory/daily/2026-03-20.md
+/home/wuxi/.openclaw/workspace/memory/daily/2026-03-26.md
